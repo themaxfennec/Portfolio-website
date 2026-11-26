@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alex Rivera — Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <button class="logo" data-go="home">&gt;_ alex.rivera</button>
+  <div class="links" id="links">
+    <button data-go="home" data-s="about">about</button>
+    <button data-go="home" data-s="projects">projects</button>
+    <button data-go="home" data-s="education">education</button>
+    <button data-go="home" data-s="certificates">certs</button>
+    <button data-go="home" data-s="contact">contact</button>
+    <button data-go="projects" data-page="1">deep-dive ↗</button>
+  </div>
+</div></nav>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home"><div class="wrap">
+  <div class="hero">
+    <div class="term"><b>~/portfolio</b> $ whoami<span class="cur"></span></div>
+    <h1>Hi, I’m Alex.<br><span>I build things</span> that run.</h1>
+    <p class="lead">Computer Science undergrad focused on software engineering, machine learning, and systems. I like turning messy problems into clean, shipped code.</p>
+    <div class="btns">
+      <button class="btn fill" data-go="projects">view_projects()</button>
+      <button class="btn" data-go="home" data-s="contact">contact_me()</button>
+    </div>
+  </div>
+
+  <section id="about"><p class="tag">// 01</p><h2>About me</h2>
+    <div class="about">
+      <div class="card">
+        <p style="margin-top:0">I’m a third-year Computer Science student who loves building tools, from small command-line utilities to full-stack apps. I’m most curious about machine learning, distributed systems, and developer tooling.</p>
+        <p>Outside class I contribute to open source, mentor first-year students, and compete in hackathons. Replace this text with your own story: what drives you and what you’re looking for next.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">C++</span><span class="chip">SQL</span><span class="chip">Git</span><span class="chip">Docker</span><span class="chip">PyTorch</span></div>
+      </div>
+      <div class="card stats">
+        <div class="stat">status<b>open to internships</b></div>
+        <div class="stat">location<b>Your City, ST</b></div>
+        <div class="stat">gpa<b>3.8 / 4.0</b></div>
+        <div class="stat">grad<b>May 2028</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects"><p class="tag">// 02</p><h2>Projects</h2>
+    <div class="grid" id="pcards"></div>
+  </section>
+
+  <section id="education"><p class="tag">// 03</p><h2>Education</h2>
+    <div class="tl">
+      <div class="card edu"><span class="meta">2024 — 2028</span><h3>B.S. Computer Science</h3><p>Your University · Minor in Mathematics</p><div class="chips"><span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Operating Systems</span><span class="chip">Machine Learning</span></div></div>
+      <div class="card edu"><span class="meta">2020 — 2024</span><h3>High School Diploma</h3><p>Your High School · AP Computer Science A, AP Calculus BC</p></div>
+    </div>
+  </section>
+
+  <section id="certificates"><p class="tag">// 04</p><h2>Certificates</h2>
+    <div class="grid">
+      <div class="card cert"><i>◆</i><div><h3>AWS Cloud Practitioner</h3><p>Amazon Web Services · 2025</p></div></div>
+      <div class="card cert"><i>◆</i><div><h3>Deep Learning Specialization</h3><p>Coursera · DeepLearning.AI · 2025</p></div></div>
+      <div class="card cert"><i>◆</i><div><h3>Google IT Automation with Python</h3><p>Google · 2024</p></div></div>
+    </div>
+  </section>
+
+  <section id="contact"><p class="tag">// 05</p><h2>Contact me</h2>
+    <div class="contact">
+      <div class="card clinks">
+        <p style="margin:0 0 8px;color:var(--muted)">Open to internships, research, and collaboration.</p>
+        <a href="mailto:you@example.com">email <span>you@example.com</span></a>
+        <a href="https://github.com/" target="_blank" rel="noopener">github <span>@yourhandle ↗</span></a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">linkedin <span>/in/yourname ↗</span></a>
+      </div>
+      <div class="card">
+        <form id="cf">
+          <input name="n" placeholder="name" required>
+          <input name="e" type="email" placeholder="email" required>
+          <textarea name="m" rows="4" placeholder="message" required></textarea>
+          <button class="btn fill" type="submit">send_message()</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</div></div>
+
+<!-- PROJECTS -->
+<div class="view" id="v-projects"><div class="wrap">
+  <div class="ph">
+    <button class="back" data-go="home">← cd ..</button>
+    <p class="tag" style="margin-top:28px">// deep dive</p>
+    <h1>Projects<span style="color:var(--accent)">.</span></h1>
+    <p class="lead">A closer look at what I built, why, how, and what I learned.</p>
+  </div>
+  <div id="pdetail"></div>
+</div></div>
+</main>
+
+<footer><div class="wrap">© 2026 Alex Rivera · built with HTML, CSS &amp; caffeine</div></footer>
+
+<script>
+var P=[
+ {id:"p1",t:"TaskFlow",s:"Collaborative kanban app with real-time sync",stack:["React","Node.js","WebSockets","PostgreSQL"],
+  prob:"Student teams juggle group projects across chats and spreadsheets, and nothing stays in sync.",
+  how:["Designed a normalized Postgres schema for boards, lists, and cards","Built real-time updates over WebSockets with optimistic UI","Added JWT auth and role-based permissions"],
+  out:"Used by 40+ students during a semester. Cut average card-update latency to under 80 ms.",learn:"Conflict resolution is harder than it looks; I learned to use versioned updates."},
+ {id:"p2",t:"SentiMind",s:"Sentiment classifier for campus course reviews",stack:["Python","PyTorch","scikit-learn","Flask"],
+  prob:"Course feedback is long and unstructured, which makes trends hard to spot.",
+  how:["Collected and labeled 5,000 reviews","Fine-tuned a small transformer and compared it with a TF-IDF baseline","Served predictions through a Flask API with a simple dashboard"],
+  out:"Reached 91% accuracy, 8 points above the baseline.",learn:"Data quality beats model size. Cleaning labels gave the largest gain."},
+ {id:"p3",t:"MiniShell",s:"A Unix-style shell written in C",stack:["C","POSIX","Make","GDB"],
+  prob:"I wanted to understand what actually happens when you type a command.",
+  how:["Implemented parsing, pipes, redirection, and job control","Handled signals and process groups correctly","Wrote a test suite in Bash with 60+ cases"],
+  out:"Passes all course test suites and runs real-world scripts.",learn:"Careful memory management and debugging with GDB and Valgrind."}
+];
+function esc(s){return s}
+document.getElementById('pcards').innerHTML=P.map(function(p,i){
+ return '<div class="card pc" data-p="'+p.id+'"><span class="meta">PROJECT_0'+(i+1)+'</span><h3>'+p.t+'</h3><p>'+p.s+'</p><div class="chips">'+p.stack.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><span class="go">read_more →</span></div>'}).join('');
+document.getElementById('pdetail').innerHTML=P.map(function(p,i){
+ return '<article class="proj" id="'+p.id+'"><div class="side"><div class="n">0'+(i+1)+'</div><div>2025</div><div>solo / team</div></div><div>'+
+ '<h2>'+p.t+'</h2><p style="color:var(--muted);margin:0 0 14px">'+p.s+'</p><div class="shot">[ screenshot / demo placeholder ]</div>'+
+ '<div class="blk"><h4>Problem</h4><p>'+p.prob+'</p></div>'+
+ '<div class="blk"><h4>Approach</h4><ul>'+p.how.map(function(h){return '<li>'+h+'</li>'}).join('')+'</ul></div>'+
+ '<div class="blk"><h4>Stack</h4><div class="chips" style="margin:0">'+p.stack.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div></div>'+
+ '<div class="blk"><h4>Outcome</h4><p>'+p.out+'</p></div>'+
+ '<div class="blk"><h4>What I learned</h4><p>'+p.learn+'</p></div>'+
+ '<div class="btns"><a class="btn" href="https://github.com/" target="_blank" rel="noopener">source ↗</a><a class="btn" href="#" onclick="return false">live_demo ↗</a></div></div></article>'}).join('');
+
+var views={home:document.getElementById('v-home'),projects:document.getElementById('v-projects')};
+function show(v){
+ for(var k in views)views[k].classList.toggle('on',k===v);
+ document.querySelectorAll('.links button').forEach(function(b){b.classList.toggle('on',b.dataset.page&&v==='projects')});
+}
+function route(){var h=location.hash.replace('#','');show(h==='projects'?'projects':'home')}
+function go(v,s,pid){
+ var want=v==='projects'?'projects':'home';
+ if(location.hash.replace('#','')!==want){try{location.hash=want}catch(e){}}
+ show(want);
+ requestAnimationFrame(function(){
+  var el=s?document.getElementById(s):pid?document.getElementById(pid):null;
+  if(el)el.scrollIntoView({behavior:'smooth'});else window.scrollTo({top:0});
+ });
+}
+document.addEventListener('click',function(e){
+ var pc=e.target.closest('[data-p]');if(pc){go('projects',null,pc.dataset.p);return}
+ var b=e.target.closest('[data-go]');if(b)go(b.dataset.go,b.dataset.s);
+});
+window.addEventListener('hashchange',route);
+document.getElementById('cf').addEventListener('submit',function(e){
+ e.preventDefault();var f=e.target;
+ var u='mailto:you@example.com?subject='+encodeURIComponent('Portfolio message from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n— '+f.n.value+' ('+f.e.value+')');
+ window.location.href=u;
+});
+route();
+</script>
+</body>
+</html>

@@ -4,41 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maxwell Remski — Portfolio</title>
+<meta name="description" content="Portfolio of Maxwell Remski, an IT undergraduate focused on software engineering, networking, and cybersecurity.">
+<meta name="theme-color" content="#0b0b0b">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<style>
+  /* Small additions on top of style.css */
+  .skip{position:absolute;left:-9999px;top:0;z-index:100;padding:8px 14px;background:var(--accent);color:#000}
+  .skip:focus{left:8px;top:8px}
+  main:focus{outline:none}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .pc{cursor:pointer}
+  #cf-status{margin:10px 0 0;color:var(--muted);min-height:1.4em}
+</style>
 </head>
 <body>
-<nav><div class="wrap">
-  <button class="logo" data-go="home">&gt;_ Maxwell-Remski</button>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav aria-label="Primary"><div class="wrap">
+  <button type="button" class="logo" data-go="home">&gt;_ Maxwell-Remski</button>
   <div class="links" id="links">
-    <button data-go="home" data-s="about">about</button>
-    <button data-go="home" data-s="projects">projects</button>
-    <button data-go="home" data-s="education">education</button>
-    <button data-go="home" data-s="certificates">certs</button>
-    <button data-go="home" data-s="contact">contact</button>
-    <button data-go="projects" data-page="1">deep-dive ↗</button>
+    <button type="button" data-go="home" data-s="about">about</button>
+    <button type="button" data-go="home" data-s="projects">projects</button>
+    <button type="button" data-go="home" data-s="education">education</button>
+    <button type="button" data-go="home" data-s="certificates">certs</button>
+    <button type="button" data-go="home" data-s="contact">contact</button>
+    <button type="button" data-go="projects" data-page="1">deep-dive ↗</button>
   </div>
 </div></nav>
 
-<main>
+<main id="main" tabindex="-1">
 <!-- HOME -->
 <div class="view" id="v-home"><div class="wrap">
-  <div class="hero">
-    <div class="term"><b>~/portfolio</b> $ whoami<span class="cur"></span></div>
+  <header class="hero">
+    <div class="term"><b>~/portfolio</b> $ whoami<span class="cur" aria-hidden="true"></span></div>
     <h1>Maxwell Remski<br><span>I make things</span> that work.</h1>
     <p class="lead">IT undergrad focused on software engineering, networking, and cybersecurity.</p>
     <div class="btns">
-      <button class="btn fill" data-go="projects">view_projects()</button>
-      <button class="btn" data-go="home" data-s="contact">contact_me()</button>
+      <button type="button" class="btn fill" data-go="projects">view_projects()</button>
+      <button type="button" class="btn" data-go="home" data-s="contact">contact_me()</button>
     </div>
-  </div>
+  </header>
 
-  <section id="about"><p class="tag">// 01</p><h2>About me</h2>
+  <section id="about" aria-labelledby="h-about"><p class="tag" aria-hidden="true">// 01</p><h2 id="h-about">About me</h2>
     <div class="about">
       <div class="card">
         <p style="margin-top:0">Information Technology undergraduate with hands-on experience in Linux systems administration, enterprise SIEM monitoring, and containerized network infrastructure. Proven track record in automated troubleshooting and user permission management across multi-platform environments with high accuracy.</p>
-        <p>Outside class I make an open source for streaming and cybersecurity.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Git</span>
+        <p>Outside class, I build open-source tools for streaming and cybersecurity.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Git</span></div>
       </div>
       <div class="card stats">
         <div class="stat">status<b>open to internships and full-time opportunities</b></div>
@@ -50,36 +66,37 @@
     </div>
   </section>
 
-  <section id="projects"><p class="tag">// 02</p><h2>Projects</h2>
+  <section id="projects" aria-labelledby="h-projects"><p class="tag" aria-hidden="true">// 02</p><h2 id="h-projects">Projects</h2>
     <div class="grid" id="pcards"></div>
   </section>
 
-  <section id="education"><p class="tag">// 03</p><h2>Education</h2>
+  <section id="education" aria-labelledby="h-education"><p class="tag" aria-hidden="true">// 03</p><h2 id="h-education">Education</h2>
     <div class="tl">
       <div class="card edu"><span class="meta">2024 — 2027</span><h3>B.S. IT</h3><p>ASU</p><div class="chips"><span class="chip">Network Administration</span><span class="chip">Cybersecurity</span><span class="chip">Operating Systems</span><span class="chip">AI Agents</span></div></div>
     </div>
   </section>
 
-  <section id="certificates"><p class="tag">// 04</p><h2>Certificates</h2>
+  <section id="certificates" aria-labelledby="h-certs"><p class="tag" aria-hidden="true">// 04</p><h2 id="h-certs">Certificates</h2>
     <div class="grid">
-      <div class="card cert"><i>◆</i><div><h3>AWS Cloud Practitioner</h3><p>Amazon Web Services · 2025</p></div></div>
+      <div class="card cert"><i aria-hidden="true">◆</i><div><h3>AWS Cloud Practitioner</h3><p>Amazon Web Services · 2025</p></div></div>
     </div>
   </section>
 
-  <section id="contact"><p class="tag">// 05</p><h2>Contact me</h2>
+  <section id="contact" aria-labelledby="h-contact"><p class="tag" aria-hidden="true">// 05</p><h2 id="h-contact">Contact me</h2>
     <div class="contact">
       <div class="card clinks">
         <p style="margin:0 0 8px;color:var(--muted)">Open to internships, research, and collaboration.</p>
         <a href="mailto:fox38fen@gmail.com">email <span>fox38fen@gmail.com</span></a>
-        <a href="https://github.com/themaxfennec" target="_blank" rel="noopener">github <span>@themaxfennec ↗</span></a>
-        <a href="https://www.linkedin.com/in/maxwell-remski-1049b93b3/" target="_blank" rel="noopener">linkedin <span>/in/maxwell-remski ↗</span></a>
+        <a href="https://github.com/themaxfennec" target="_blank" rel="noopener noreferrer">github <span>@themaxfennec ↗</span></a>
+        <a href="https://www.linkedin.com/in/maxwell-remski-1049b93b3/" target="_blank" rel="noopener noreferrer">linkedin <span>/in/maxwell-remski ↗</span></a>
       </div>
       <div class="card">
         <form id="cf">
-          <input name="n" placeholder="name" required>
-          <input name="e" type="email" placeholder="email" required>
-          <textarea name="m" rows="4" placeholder="message" required></textarea>
+          <input name="n" placeholder="name" aria-label="Your name" autocomplete="name" required>
+          <input name="e" type="email" placeholder="email" aria-label="Your email" autocomplete="email" required>
+          <textarea name="m" rows="4" placeholder="message" aria-label="Your message" required></textarea>
           <button class="btn fill" type="submit">send_message()</button>
+          <p id="cf-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
@@ -88,72 +105,18 @@
 
 <!-- PROJECTS -->
 <div class="view" id="v-projects"><div class="wrap">
-  <div class="ph">
-    <button class="back" data-go="home">← cd ..</button>
-    <p class="tag" style="margin-top:28px">// deep dive</p>
+  <header class="ph">
+    <button type="button" class="back" data-go="home">← cd ..</button>
+    <p class="tag" style="margin-top:28px" aria-hidden="true">// deep dive</p>
     <h1>Projects<span style="color:var(--accent)">.</span></h1>
     <p class="lead">A closer look at what I built, why, how, and what I learned.</p>
-  </div>
+  </header>
   <div id="pdetail"></div>
 </div></div>
 </main>
 
-<footer><div class="wrap">© 2026 Maxwell Remski · built with HTML, CSS &amp; an iv of caffeine</div></footer>
+<footer><div class="wrap">© <span id="year">2026</span> Maxwell Remski · built with HTML, CSS &amp; caffeine</div></footer>
 
-<script>
-var P=[
- {id:"p1",t:"TaskFlow",s:"Collaborative kanban app with real-time sync",stack:["React","Node.js","WebSockets","PostgreSQL"],
-  prob:"Student teams juggle group projects across chats and spreadsheets, and nothing stays in sync.",
-  how:["Designed a normalized Postgres schema for boards, lists, and cards","Built real-time updates over WebSockets with optimistic UI","Added JWT auth and role-based permissions"],
-  out:"Used by 40+ students during a semester. Cut average card-update latency to under 80 ms.",learn:"Conflict resolution is harder than it looks; I learned to use versioned updates."},
- {id:"p2",t:"SentiMind",s:"Sentiment classifier for campus course reviews",stack:["Python","PyTorch","scikit-learn","Flask"],
-  prob:"Course feedback is long and unstructured, which makes trends hard to spot.",
-  how:["Collected and labeled 5,000 reviews","Fine-tuned a small transformer and compared it with a TF-IDF baseline","Served predictions through a Flask API with a simple dashboard"],
-  out:"Reached 91% accuracy, 8 points above the baseline.",learn:"Data quality beats model size. Cleaning labels gave the largest gain."},
- {id:"p3",t:"MiniShell",s:"A Unix-style shell written in C",stack:["C","POSIX","Make","GDB"],
-  prob:"I wanted to understand what actually happens when you type a command.",
-  how:["Implemented parsing, pipes, redirection, and job control","Handled signals and process groups correctly","Wrote a test suite in Bash with 60+ cases"],
-  out:"Passes all course test suites and runs real-world scripts.",learn:"Careful memory management and debugging with GDB and Valgrind."}
-];
-function esc(s){return s}
-document.getElementById('pcards').innerHTML=P.map(function(p,i){
- return '<div class="card pc" data-p="'+p.id+'"><span class="meta">PROJECT_0'+(i+1)+'</span><h3>'+p.t+'</h3><p>'+p.s+'</p><div class="chips">'+p.stack.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div><span class="go">read_more →</span></div>'}).join('');
-document.getElementById('pdetail').innerHTML=P.map(function(p,i){
- return '<article class="proj" id="'+p.id+'"><div class="side"><div class="n">0'+(i+1)+'</div><div>2025</div><div>solo / team</div></div><div>'+
- '<h2>'+p.t+'</h2><p style="color:var(--muted);margin:0 0 14px">'+p.s+'</p><div class="shot">[ screenshot / demo placeholder ]</div>'+
- '<div class="blk"><h4>Problem</h4><p>'+p.prob+'</p></div>'+
- '<div class="blk"><h4>Approach</h4><ul>'+p.how.map(function(h){return '<li>'+h+'</li>'}).join('')+'</ul></div>'+
- '<div class="blk"><h4>Stack</h4><div class="chips" style="margin:0">'+p.stack.map(function(x){return '<span class="chip">'+x+'</span>'}).join('')+'</div></div>'+
- '<div class="blk"><h4>Outcome</h4><p>'+p.out+'</p></div>'+
- '<div class="blk"><h4>What I learned</h4><p>'+p.learn+'</p></div>'+
- '<div class="btns"><a class="btn" href="https://github.com/" target="_blank" rel="noopener">source ↗</a><a class="btn" href="#" onclick="return false">live_demo ↗</a></div></div></article>'}).join('');
-
-var views={home:document.getElementById('v-home'),projects:document.getElementById('v-projects')};
-function show(v){
- for(var k in views)views[k].classList.toggle('on',k===v);
- document.querySelectorAll('.links button').forEach(function(b){b.classList.toggle('on',b.dataset.page&&v==='projects')});
-}
-function route(){var h=location.hash.replace('#','');show(h==='projects'?'projects':'home')}
-function go(v,s,pid){
- var want=v==='projects'?'projects':'home';
- if(location.hash.replace('#','')!==want){try{location.hash=want}catch(e){}}
- show(want);
- requestAnimationFrame(function(){
-  var el=s?document.getElementById(s):pid?document.getElementById(pid):null;
-  if(el)el.scrollIntoView({behavior:'smooth'});else window.scrollTo({top:0});
- });
-}
-document.addEventListener('click',function(e){
- var pc=e.target.closest('[data-p]');if(pc){go('projects',null,pc.dataset.p);return}
- var b=e.target.closest('[data-go]');if(b)go(b.dataset.go,b.dataset.s);
-});
-window.addEventListener('hashchange',route);
-document.getElementById('cf').addEventListener('submit',function(e){
- e.preventDefault();var f=e.target;
- var u='mailto:you@example.com?subject='+encodeURIComponent('Portfolio message from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n— '+f.n.value+' ('+f.e.value+')');
- window.location.href=u;
-});
-route();
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>

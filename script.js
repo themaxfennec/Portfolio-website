@@ -23,7 +23,7 @@ const PROJECTS = [
       "Configured a RAID 1 array across multiple drives to ensure zero-data-loss redundancy and high availability for network storage.",
       "Managed disk configuration, users, and permissions through a browser-based interface."
     ],
-    image: "",
+    image: "Assets/nas.png",
   },
   {
     id: "media-server",
@@ -35,8 +35,7 @@ const PROJECTS = [
       "Architecting a containerized media environment using Docker and Docker Compose on a Linux-based host.",
       "Leveraged Git and GitHub to source, modify, and deploy configuration files and automated indexing tools.",
       "Configuring persistent volumes and internal Docker networking to ensure data integrity and seamless container communication."
-    ],
-    image: "",
+    ]
   }
 ];
 
@@ -76,7 +75,7 @@ function renderDetails() {
   $("pdetail").innerHTML = PROJECTS.map((p, i) => {
     const pic = p.image
       ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" style="width:100%;border:1px solid var(--line)">`
-      : `<div class="shot">[ screenshot / photo placeholder ]</div>`;
+      : "";
     const href = safeUrl(p.link);
     const src = href
       ? `<div class="btns"><a class="btn" href="${esc(href)}" target="_blank" rel="noopener noreferrer">source ↗</a></div>`

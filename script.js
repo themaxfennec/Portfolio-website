@@ -16,7 +16,7 @@ const PROJECTS = [
     title: "DIY NAS System",
     date: "Winter 2026",
     summary: "Raspberry Pi network storage with RAID 1 redundancy.",
-    tech: ["Raspberry Pi", "OpenMediaVault", "RAID 1", "SSH", "Linux"],
+    tech: ["Raspberry Pi", "OpenMediaVault", "SSH", "Linux"],
     bullets: [
       "Designed and deployed a Raspberry Pi-based NAS solution providing centralized home network storage.",
       "Installed and configured OpenMediaVault on a headless Raspberry Pi via SSH, troubleshooting network connectivity and permission issues for users during deployment.",
@@ -35,6 +35,17 @@ const PROJECTS = [
       "Architecting a containerized media environment using Docker and Docker Compose on a Linux-based host.",
       "Leveraged Git and GitHub to source, modify, and deploy configuration files and automated indexing tools.",
       "Configuring persistent volumes and internal Docker networking to ensure data integrity and seamless container communication."
+    ]
+  },
+  {
+    id:"basic-agent",
+    title: "Basic Agent",
+    date:"Fall 2026",
+    summary:"Basic agent that can be modified",
+    tech: ["Langchain","Python","LLMs","API"],
+    bullets:[
+    "Built a reusable LLM agent template in Python with tools for reading files, writing files, and searching, so new capabilities can be added with minimal code changes",
+    "Used LangChain to define and register custom tools and connect the agent to an LLM provider through secure API-key configuration"
     ]
   }
 ];

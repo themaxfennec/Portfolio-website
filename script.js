@@ -44,8 +44,8 @@ const PROJECTS = [
     summary:"Basic agent that can be modified",
     tech: ["Langchain","Python","LLMs","API"],
     bullets:[
-    "Built a reusable LLM agent template in Python with tools for reading files, writing files, and searching, so new capabilities can be added with minimal code changes",
-    "Used LangChain to define and register custom tools and connect the agent to an LLM provider through secure API-key configuration"
+    "Built a reusable LLM agent template in Python with tools for reading files, writing files, and searching, so new capabilities can be added with minimal code changes.",
+    "Used LangChain to define and register custom tools and connect the agent to an LLM provider through secure API-key configuration."
     ]
   }
 ];
